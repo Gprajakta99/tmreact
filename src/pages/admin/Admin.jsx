@@ -18,7 +18,7 @@ function Admin() {
     setError("");
 
     try {
-      const res = await fetch("https://demo-ifuf.onrender.com/admin/login", {
+      const res = await fetch("http://localhost:5000/admin/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(formData),

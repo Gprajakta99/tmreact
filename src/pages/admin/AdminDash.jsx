@@ -21,7 +21,7 @@ function AdminDashboard() {
 
   const fetchTasks = async () => {
     try {
-      const res = await fetch("https://demo-ifuf.onrender.com/tasks", {
+      const res = await fetch("http://localhost:5000/tasks", {
         headers: {
           Authorization: `Bearer ${token}`,
         },
@@ -40,7 +40,7 @@ function AdminDashboard() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const res = await fetch("https://demo-ifuf.onrender.com/tasks", {
+      const res = await fetch("http://localhost:5000/tasks", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

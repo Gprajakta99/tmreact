@@ -8,7 +8,7 @@ function Dashboard() {
       const token = localStorage.getItem("token");
 
       try {
-        const res = await fetch(`https://demo-ifuf.onrender.com/mytasks`, {
+        const res = await fetch(`http://localhost:5000/mytasks`, {
           method: "GET",
           headers: {
             "Content-Type": "application/json",
